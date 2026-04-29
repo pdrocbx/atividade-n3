@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de média semestral</title>
+
+  <!-- Ligando o CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Simulador de média semestral</h1>
+
+  <form id="formNotas">
+
+    <h3>N1</h3>
+    <div class="campo">
+      <label>Atividade 1</label>
+      <input type="text" id="atv1" placeholder="Digite a nota">
+      <div class="erro" id="erro-atv1"></div>
+    </div>
+
+    <div class="campo">
+      <label>Prova 1</label>
+      <input type="text" id="prova1" placeholder="Digite a nota">
+      <div class="erro" id="erro-prova1"></div>
+    </div>
+
+    <h3>N2</h3>
+    <div class="campo">
+      <label>Prova Integrada</label>
+      <input type="text" id="provaIntegrada" placeholder="Digite a nota">
+      <div class="erro" id="erro-provaIntegrada"></div>
+    </div>
+
+    <h3>N3</h3>
+    <div class="campo">
+      <label>Atividade 2</label>
+      <input type="text" id="atv2" placeholder="Digite a nota">
+      <div class="erro" id="erro-atv2"></div>
+    </div>
+
+    <div class="campo">
+      <label>Prova 2</label>
+      <input type="text" id="prova2" placeholder="Digite a nota">
+      <div class="erro" id="erro-prova2"></div>
+    </div>
+
+    <button type="submit" id="btnCalcular" disabled>Calcular</button>
+  </form>
+
+  <div id="resultado"></div>
+</div>
+
+<footer>
+  Desenvolvido por Pedro Henrique Gonçalves Marques
+</footer>
+
+<!-- Ligando o JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
